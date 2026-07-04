@@ -1,0 +1,7 @@
+name = "fr-servicos"
+pages_build_output_dir = ".open-next"
+compatibility_date = "2024-12-18"
+compatibility_flags = ["nodejs_compat"]
+
+[vars]
+NEXT_PUBLIC_SITE_URL = "https://fr-servicos.pages.dev"

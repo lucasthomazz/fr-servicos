@@ -1,0 +1,58 @@
+import type { Service } from "@/types";
+
+export const services: Service[] = [
+  {
+    id: "service-security",
+    slug: "seguranca",
+    title: "Segurança",
+    description: "Câmeras, alarmes, CFTV e sistemas de monitoramento para proteger o que realmente importa.",
+    icon: "Cctv",
+    image: "/images/project-security-v2.webp",
+    whatsappContext: "Olá! Vim pelo site e quero um orçamento para segurança eletrônica.",
+  },
+  {
+    id: "service-network",
+    slug: "redes",
+    title: "Redes",
+    description: "Cabeamento estruturado, racks, servidores, Wi-Fi e infraestrutura de rede completa.",
+    icon: "Server",
+    image: "/images/project-cabling-v2.webp",
+    whatsappContext: "Olá! Vim pelo site e quero um orçamento para redes e cabeamento estruturado.",
+  },
+  {
+    id: "service-electric",
+    slug: "eletrica",
+    title: "Elétrica",
+    description: "Instalações elétricas residenciais, comerciais e industriais com segurança e qualidade.",
+    icon: "Zap",
+    image: "/images/corporate-infrastructure-v2.webp",
+    whatsappContext: "Olá! Vim pelo site e quero um orçamento para instalação elétrica.",
+  },
+  {
+    id: "service-lighting",
+    slug: "iluminacao",
+    title: "Iluminação",
+    description: "Projetos de iluminação interna e externa com tecnologia LED e automação.",
+    icon: "Lightbulb",
+    image: "/images/project-lighting-v2.webp",
+    whatsappContext: "Olá! Vim pelo site e quero um orçamento para iluminação.",
+  },
+  {
+    id: "service-gates",
+    slug: "portoes",
+    title: "Portões",
+    description: "Automação de portões, motores, interfones e controle de acesso com praticidade.",
+    icon: "Fence",
+    image: "/images/project-gate-v2.webp",
+    whatsappContext: "Olá! Vim pelo site e quero um orçamento para automação de portões.",
+  },
+  {
+    id: "service-ev",
+    slug: "carregadores",
+    title: "Carregadores veiculares",
+    description: "Instalação de carregadores para carros elétricos residenciais e comerciais.",
+    icon: "CarFront",
+    image: "/images/project-ev-commercial-v2.webp",
+    whatsappContext: "Olá! Vim pelo site e quero um orçamento para carregador veicular.",
+  },
+];
