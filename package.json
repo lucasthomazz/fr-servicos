@@ -1,0 +1,25 @@
+{
+  "name": "finance-system",
+  "version": "0.1.0",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev -w @finance/web --",
+    "dev:web": "npm run dev -w @finance/web --",
+    "dev:api": "npm run dev -w @finance/api",
+    "build": "npm run build --workspaces --if-present",
+    "lint": "npm run lint --workspaces --if-present",
+    "check": "npm run check --workspaces --if-present"
+  },
+  "overrides": {
+    "next": {
+      "postcss": "^8.5.10"
+    }
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

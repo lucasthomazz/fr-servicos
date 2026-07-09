@@ -1,40 +1,53 @@
-# Welcome to Conductor
+# Finance System
 
-This is the starter project for Conductor, a macOS app for running multiple coding agents in parallel in isolated git worktree workspaces.
+Monorepo for a simple finance system with a Next.js frontend, a backend API workspace,
+shared contracts, shared types, and shared UI foundations.
 
-The app is intentionally tiny: one dependency-free `index.html` file plus a few static assets in `public/`. There is no install step, build step, package manager, framework, or dev server.
+## Structure
 
-## How Conductor Uses This Project
-
-Conductor creates each workspace as its own git worktree and branch. The checked-in `.conductor/settings.toml` tells Conductor how to prepare and run this starter app:
-
-```toml
-"$schema" = "https://conductor.build/schemas/settings.repo.schema.json"
-
-[scripts]
-setup = "true"
-run = "open index.html"
+```text
+apps/
+  web/      Next.js frontend owned by Codex
+  api/      Backend API workspace owned by Claude
+packages/
+  shared/   Shared constants, resource paths, and error codes
+  types/    Shared contract descriptors for API models
+  ui/       Shared UI tokens/classes and future reusable UI primitives
+docs/       Architecture, API contract, and roadmap
 ```
 
-When you create a workspace, setup succeeds immediately. When you click Run on macOS, Conductor opens the HTML file in your default browser.
+## Development
 
-## Local Development
-
-Open the app directly:
+Install dependencies:
 
 ```sh
-open index.html
+npm install
 ```
 
-Edit `index.html`, then refresh the browser.
+Run the frontend:
 
-## Project Structure
+```sh
+npm run dev
+```
 
-- `index.html` contains the UI, styling, and interaction logic.
-- `public/` contains static assets used by the page.
-- `.conductor/settings.toml` contains the shared Conductor workspace scripts.
-- `.context/` is available in Conductor workspaces for gitignored notes and handoff files between agents.
+Run the API placeholder:
 
-## Learn More
+```sh
+npm run dev:api
+```
 
-- [Conductor docs](https://conductor.build/docs)
+Build workspaces that define a build script:
+
+```sh
+npm run build
+```
+
+## Ownership
+
+- Codex implements `apps/web` and frontend-facing packages.
+- Claude implements `apps/api` and backend persistence/business rules.
+- Shared contracts live in `packages/` and `docs/`.
+
+## Contract
+
+The frontend/backend contract is documented in [docs/api-contract.md](docs/api-contract.md).

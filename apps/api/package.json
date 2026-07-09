@@ -1,0 +1,14 @@
+{
+  "name": "@finance/api",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node src/server.js",
+    "check": "node --check src/server.js"
+  },
+  "dependencies": {
+    "@finance/shared": "0.1.0",
+    "@finance/types": "0.1.0"
+  }
+}
